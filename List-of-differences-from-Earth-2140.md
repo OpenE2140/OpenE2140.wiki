@@ -1,5 +1,3 @@
-# List of differences from Earth 2140
-
 This page lists of all things that OpenE2140 is different from from Earth 2140.
 
 # Rendering
