@@ -188,3 +188,8 @@ Also, not all buildings start getting insufficient power, when state of low powe
 
 [VIDEO: Production at low power](https://dalek.zone/w/7Yr8ANm3agCor5U2fANnsn)
 
+Some buildings need special behavior when there's low power:
+
+- Mine: mining towers animate less frequently than frequency at which the mine intermittently has power supply, 
+
+![mine_low_power](https://github.com/OpenE2140/OpenE2140/assets/119738087/0b165866-2319-406a-a64b-6f10ebcca6f3)
