@@ -145,6 +145,12 @@ MINER-BT building walls
 
 [Pillbox + Defend Tower](https://dalek.zone/w/kw2dRBFWJvt6ZFbAxEDsn5)
 
+## Refinery
+
+![e2140_refinery_damaged_smoke_chimney_reparing2](https://github.com/OpenE2140/OpenE2140/assets/119738087/b92981d9-70de-4023-a359-ec2e4baccbc9)
+
+Refinery processing ore while under attack (switching to damaged visual in the process).
+
 # Resources
 
 Resources are retrieved by mining ore from tiles that have special "attribute" - i.e. they contain ore. Mining ore requires building Mine building on top of at least one ore tile. No other regular building can be built on top of ore tiles (only after they're mined completely - i.e. depleted).
