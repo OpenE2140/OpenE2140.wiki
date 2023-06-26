@@ -13,7 +13,7 @@ Multiple changes to rendering of units cloaked by SHADOW has been done:
 This makes cloaked units more recognizable while keeping distinct visual appearance of the cloak function.
 
 
-2. Muzzle flash from units using these kind of weapons is visible to both SHADOW owner and its enemy:
+2. Muzzle flash from units using these kind of weapons (like machine guns) is visible to both SHADOW owner and its enemy:
 
 ![opene2140_muzzle_flash_invisible_unit](https://user-images.githubusercontent.com/119738087/231454136-56a57ee7-43d5-4b72-bbd9-c7e083f37058.gif)
 ![opene2140_muzzle_flash_cloaked_shadow_unit_semitransparent](https://user-images.githubusercontent.com/119738087/231437161-caa529a9-cd3d-41fc-94b5-068a9b8b0014.gif)
